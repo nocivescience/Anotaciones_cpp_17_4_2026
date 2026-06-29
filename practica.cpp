@@ -2,6 +2,8 @@
 #include <vector>
 #include <memory> // Para punteros inteligentes (->)
 #include <string>
+#include <thread>
+#include <chrono>
 
 // --- Uso de :: (Ámbito) ---
 // Namespace para organizar nuestro código
@@ -40,6 +42,13 @@ int main() {
     // Usamos -> porque no tenemos el objeto, tenemos la dirección
     punteroCoche->marca = "Subaru"; 
     punteroCoche->pitar(); // Sigue la dirección y ejecuta pitar()
+
+    for (int i =0; i<15; i++){
+        std::cout << "cuneta: " << i << std::endl;
+        std::this_thread::sleep_for(1s);
+        
+    }
+
 
     return 0;
 }

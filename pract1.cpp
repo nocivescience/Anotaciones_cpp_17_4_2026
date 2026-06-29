@@ -15,3 +15,17 @@ template <typename T>
 void imprimirDato(T algo) {
     std::cout << "[LOG]: " << algo << std::endl;
 }
+int main() {
+    Taller::Auto miCoche; 
+    miCoche.marca = "Toyota";
+
+    imprimirDato<int>(51); 
+    imprimirDato<std::string>("Iniciando motor...");
+
+    auto punteroCoche = std::make_unique<Taller::Auto>();
+    
+    punteroCoche->marca = "Subaru"; 
+    punteroCoche->pitar(); 
+
+    return 0;
+}
